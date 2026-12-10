@@ -130,8 +130,13 @@ footer a:hover {
 }
 
 .modo-oscuro section .habilidades-tecnicas,
-.modo-oscuro section .habilidades-blandas {
+.modo-oscuro section .habilidades-blandas ,
+.modo-oscuro section#contacto #contact-form {
     background-color: #0F3460;
+    color: #EAEAEA;
+}
+.modo-oscuro section#contacto #contact-form label{
+    color: #EAEAEA;
 }
 
 .Reprobado {
@@ -157,8 +162,8 @@ input {
     margin: 10px 20px 10px 0;
     height: 32px;
     border-radius: 4px;
-    border: 1.5px solid #000;
-    padding: 4px;
+    border: 1.5px solid #0005;
+    padding: 8px;
 }
 
 button#btn-calcular {
@@ -166,8 +171,46 @@ button#btn-calcular {
     border-radius: 4px;
     border: none;
     margin: 0px 0px 10px 0;
-    background: #3B82F6;
+    background: #1E3A8A;
     font-size: 16px;
     font-weight: bold;
     color: #fff;
+}
+
+#contacto #contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: #F0F4FF;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+#contact-form input {
+    margin: 0;
+    width: 100%;
+    border-radius: 4px;
+    border: 1.5px solid #0005;
+}
+
+#contact-form label {
+    color: #1E3A8A;
+    font-weight: bold;
+}
+
+textarea#mensaje {
+    border-radius: 4px;
+    border: 1.5px solid #0005;
+    padding: 8px;
+    font-family: sans-serif;
+}
+
+#contact-form button {
+    padding: 8px;
+    border: none;
+    background: #1E3A8A;
+    font-size: 16px;
+    font-weight: bold;
+    color: #f1f1f1;
+    border-radius: 4px;
 }
